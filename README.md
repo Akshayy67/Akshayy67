@@ -29,13 +29,8 @@ language switching across Telugu, Hindi, Tamil, Kannada and English.
 
 ```mermaid
 flowchart LR
-    C(["📞 Caller"]) --> P["Phone carrier<br/>Plivo · Twilio"]
-    P --> S["Speech to text<br/>VAD · barge-in"]
-    S --> L["LLM + tools<br/>Claude · Gemini"]
+    C(["📞 Caller"]) --> P["Phone carrier<br/>Plivo · Twilio"] --> S["Speech to text<br/>VAD · barge-in"] --> L["LLM + tools<br/>Claude · Gemini"] --> V["Text to speech<br/>Telugu · Hindi · English"]
     L <--> T[("Bookings · CRM<br/>knowledge base")]
-    L --> V["Text to speech<br/>Telugu · Hindi · English"]
-    V --> P
-    E["340 simulated callers<br/>+ outcome checks"] -. tests .-> L
 ```
 
 - **Agent runtime:** typed tools and customer-defined HTTP tools, with LLM failover that
