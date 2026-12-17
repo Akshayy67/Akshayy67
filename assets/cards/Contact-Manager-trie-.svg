@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300" role="img" aria-labelledby="t d">
+  <title id="t">Contact-Manager-trie-</title>
+  <desc id="d">SEARCH · TRIE VISUALIZER. A contact book whose search walks a trie as you type, lighting up every node on the path. Built with React, TypeScript, Zustand, IndexedDB (Dexie).</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#131c36"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.9" cy="0.05" r="0.75">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/>
+    </marker>
+    <marker id="arra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#fbbf24"/>
+    </marker>
+    <clipPath id="card"><rect width="520" height="300" rx="16"/></clipPath>
+    <style>
+      .lbl { font: 700 12px 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 1.8px; fill: #fbbf24; }
+      .ttl { font: 700 27px 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #f8fafc; letter-spacing: -0.3px; }
+      .dsc { font: 400 15.5px 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #a5b4cb; }
+      .chip { font: 600 12.5px 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #dbe4f0; }
+      .live { font: 700 11px 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 1.2px; fill: #86efac; }
+      .mono { font: 500 13px ui-monospace, 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; fill: #cbd5e1; }
+      .mono-s { font: 500 11px ui-monospace, 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; fill: #8b9bb4; }
+      .mono-a { font: 600 12px ui-monospace, 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; fill: #fbbf24; }
+      .blink { animation: blink 1.6s ease-in-out infinite; }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+      .lit { animation: lit 3.2s ease-in-out infinite; } @keyframes lit { 0%, 6% { opacity: 0; } 16%, 80% { opacity: 1; } 92%, 100% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="520" height="300" fill="url(#bg)"/>
+    <rect width="520" height="300" fill="url(#glow)"/>
+    <rect x="16" y="16" width="488" height="124" rx="11" fill="#ffffff" fill-opacity="0.03" stroke="#ffffff" stroke-opacity="0.07"/>
+    <rect x="16" y="16" width="488" height="124" rx="11" fill="url(#dots)"/>
+    <g transform="translate(16 16)">
+      <text x="20" y="30" class="mono-s">search as you type</text>
+      <rect x="20" y="40" width="160" height="36" rx="9" fill="#0b1020" stroke="#ffffff" stroke-opacity="0.18"/>
+      <circle cx="38" cy="56" r="6" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+      <line x1="42.5" y1="60.5" x2="47" y2="65" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/>
+      <text x="56" y="63" class="mono" style="font-size:15px">ak</text>
+      <rect class="blink" x="77" y="49" width="2" height="18" fill="#fbbf24"/>
+      <line x1="300" y1="16" x2="250" y2="52" stroke="#475569" stroke-width="1.5"/>
+      <line x1="300" y1="16" x2="350" y2="52" stroke="#475569" stroke-width="1.5"/>
+      <line x1="250" y1="52" x2="220" y2="92" stroke="#475569" stroke-width="1.5"/>
+      <line x1="250" y1="52" x2="280" y2="92" stroke="#475569" stroke-width="1.5"/>
+      <line x1="350" y1="52" x2="350" y2="92" stroke="#475569" stroke-width="1.5"/>
+      <circle cx="300" cy="16" r="7" fill="#ffffff" fill-opacity="0.05" stroke="#64748b" stroke-width="1.3"/>
+      <circle cx="250" cy="52" r="13" fill="#ffffff" fill-opacity="0.05" stroke="#64748b" stroke-width="1.3"/>
+      <text x="250" y="56.5" text-anchor="middle" class="mono">a</text>
+      <circle cx="350" cy="52" r="13" fill="#ffffff" fill-opacity="0.05" stroke="#64748b" stroke-width="1.3"/>
+      <text x="350" y="56.5" text-anchor="middle" class="mono">m</text>
+      <circle cx="220" cy="92" r="13" fill="#ffffff" fill-opacity="0.05" stroke="#64748b" stroke-width="1.3"/>
+      <text x="220" y="96.5" text-anchor="middle" class="mono">k</text>
+      <circle cx="280" cy="92" r="13" fill="#ffffff" fill-opacity="0.05" stroke="#64748b" stroke-width="1.3"/>
+      <text x="280" y="96.5" text-anchor="middle" class="mono">n</text>
+      <circle cx="350" cy="92" r="13" fill="#ffffff" fill-opacity="0.05" stroke="#64748b" stroke-width="1.3"/>
+      <text x="350" y="96.5" text-anchor="middle" class="mono">o</text>
+      <circle class="lit" cx="300" cy="16" r="7" fill="#fbbf24" style="animation-delay:-0.35s"/>
+      <line class="lit" x1="300" y1="16" x2="250" y2="52" stroke="#fbbf24" stroke-width="2.5" style="animation-delay:0.0s"/>
+      <g class="lit" style="animation-delay:0.35s"><circle cx="250" cy="52" r="13" fill="#fbbf24" fill-opacity="0.22" stroke="#fbbf24" stroke-width="1.8"/><text x="250" y="56.5" text-anchor="middle" class="mono-a">a</text></g>
+      <line class="lit" x1="250" y1="52" x2="220" y2="92" stroke="#fbbf24" stroke-width="2.5" style="animation-delay:0.7s"/>
+      <g class="lit" style="animation-delay:1.05s"><circle cx="220" cy="92" r="13" fill="#fbbf24" fill-opacity="0.22" stroke="#fbbf24" stroke-width="1.8"/><text x="220" y="96.5" text-anchor="middle" class="mono-a">k</text></g>
+      <text x="20" y="100" class="mono-s">prefix walk, node by node</text>
+    </g>
+    <rect x="402" y="26" width="92" height="24" rx="12" fill="#22c55e" fill-opacity="0.12" stroke="#4ade80" stroke-opacity="0.45"/><circle class="blink" cx="417" cy="38" r="3.5" fill="#4ade80"/><text x="427" y="42.5" class="live">LIVE DEMO</text>
+    <text x="24" y="172" class="lbl">SEARCH · TRIE VISUALIZER</text>
+    <text x="24" y="204" class="ttl">Contact-Manager-trie-</text>
+    <text x="24" y="231" class="dsc">A contact book whose search walks a trie as you type,</text>
+    <text x="24" y="252" class="dsc">lighting up every node on the path.</text>
+    <rect x="24" y="266" width="58" height="24" rx="12" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/><text x="53.0" y="282.5" text-anchor="middle" class="chip">React</text><rect x="90" y="266" width="94" height="24" rx="12" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/><text x="137.0" y="282.5" text-anchor="middle" class="chip">TypeScript</text><rect x="192" y="266" width="72" height="24" rx="12" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/><text x="228.0" y="282.5" text-anchor="middle" class="chip">Zustand</text><rect x="272" y="266" width="145" height="24" rx="12" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/><text x="344.5" y="282.5" text-anchor="middle" class="chip">IndexedDB (Dexie)</text>
+  </g>
+  <rect x="0.5" y="0.5" width="519" height="299" rx="15.5" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
+</svg>

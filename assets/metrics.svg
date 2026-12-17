@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">The voice AI platform in numbers</title>
+  <desc id="d">In production: 10,000+ calls a month across multiple clients. 2,700+ calls in 24 days by one collections agent. 389 merged pull requests. 9,500+ automated tests. 340 simulated caller personas in the eval suite. 24 typed agent tools, plus tools customers define. Retrieval down from 208-288 ms to 51 ms.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#101a33"/>
+      <stop offset="1" stop-color="#0d2a2a"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="0.5" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.18" cy="0.3" r="0.45">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="1200" height="300" rx="18"/></clipPath>
+    <style>
+      .k { font: 700 13px 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #86efac; letter-spacing: 2px; }
+      .big { font: 800 80px 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; letter-spacing: -2px; }
+      .hl { font: 600 24px 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #f8fafc; }
+      .hs { font: 400 17px 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #94a3b8; }
+      .num { font: 800 42px 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; letter-spacing: -1px; }
+      .lbl { font: 500 15px 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #cbd5e1; }
+      .live { fill: #4ade80; transform-box: fill-box; transform-origin: center; animation: ring 1.8s ease-out infinite; }
+      @keyframes ring { 0% { transform: scale(1); opacity: 0.7; } 100% { transform: scale(3); opacity: 0; } }
+      .bar { fill: url(#hero); transform-box: fill-box; transform-origin: center; animation: talk 1.6s ease-in-out infinite; }
+      @keyframes talk { 0%, 100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
+      @media (prefers-reduced-motion: reduce) { .live, .bar { animation: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#glow)"/>
+
+    <rect x="24" y="24" width="372" height="252" rx="14" fill="#ffffff" fill-opacity="0.045" stroke="#2dd4bf" stroke-opacity="0.35"/>
+    <circle class="live" cx="54" cy="60" r="5"/>
+    <circle cx="54" cy="60" r="5" fill="#4ade80"/>
+    <text x="70" y="65" class="k">IN PRODUCTION</text>
+    <text x="48" y="160" class="big" fill="url(#hero)">10,000+</text>
+    <text x="52" y="200" class="hl">calls a month</text>
+    <text x="52" y="228" class="hs">across multiple clients</text>
+    <g transform="translate(0 246)">
+      <rect class="bar" x="236" y="-7.0" width="7" height="14" rx="3.5" style="animation-delay:-0.00s"/><rect class="bar" x="249" y="-13.0" width="7" height="26" rx="3.5" style="animation-delay:-0.37s"/><rect class="bar" x="262" y="-20.0" width="7" height="40" rx="3.5" style="animation-delay:-0.74s"/><rect class="bar" x="275" y="-11.0" width="7" height="22" rx="3.5" style="animation-delay:-1.11s"/><rect class="bar" x="288" y="-17.0" width="7" height="34" rx="3.5" style="animation-delay:-1.48s"/><rect class="bar" x="301" y="-24.0" width="7" height="48" rx="3.5" style="animation-delay:-0.25s"/><rect class="bar" x="314" y="-14.0" width="7" height="28" rx="3.5" style="animation-delay:-0.62s"/><rect class="bar" x="327" y="-9.0" width="7" height="18" rx="3.5" style="animation-delay:-0.99s"/><rect class="bar" x="340" y="-18.0" width="7" height="36" rx="3.5" style="animation-delay:-1.36s"/><rect class="bar" x="353" y="-12.0" width="7" height="24" rx="3.5" style="animation-delay:-0.13s"/><rect class="bar" x="366" y="-6.0" width="7" height="12" rx="3.5" style="animation-delay:-0.50s"/>
+    </g>
+
+    <rect x="412.0" y="24.0" width="246.7" height="120.0" rx="14" fill="#ffffff" fill-opacity="0.035" stroke="#ffffff" stroke-opacity="0.08"/>
+    <rect x="434.0" y="42.0" width="28" height="3" rx="1.5" fill="#38bdf8"/>
+    <text x="434.0" y="90.0" class="num" fill="#38bdf8">2,700+</text>
+    <text x="434.0" y="114.0" class="lbl">calls in 24 days by</text>
+    <text x="434.0" y="133.0" class="lbl">one collections agent</text>
+    <rect x="670.7" y="24.0" width="246.7" height="120.0" rx="14" fill="#ffffff" fill-opacity="0.035" stroke="#ffffff" stroke-opacity="0.08"/>
+    <rect x="692.7" y="42.0" width="28" height="3" rx="1.5" fill="#a78bfa"/>
+    <text x="692.7" y="90.0" class="num" fill="#a78bfa">389</text>
+    <text x="692.7" y="114.0" class="lbl">merged pull requests</text>
+    <rect x="929.3" y="24.0" width="246.7" height="120.0" rx="14" fill="#ffffff" fill-opacity="0.035" stroke="#ffffff" stroke-opacity="0.08"/>
+    <rect x="951.3" y="42.0" width="28" height="3" rx="1.5" fill="#f472b6"/>
+    <text x="951.3" y="90.0" class="num" fill="#f472b6">9,500+</text>
+    <text x="951.3" y="114.0" class="lbl">automated tests</text>
+    <rect x="412.0" y="156.0" width="246.7" height="120.0" rx="14" fill="#ffffff" fill-opacity="0.035" stroke="#ffffff" stroke-opacity="0.08"/>
+    <rect x="434.0" y="174.0" width="28" height="3" rx="1.5" fill="#fbbf24"/>
+    <text x="434.0" y="222.0" class="num" fill="#fbbf24">340</text>
+    <text x="434.0" y="246.0" class="lbl">simulated caller personas</text>
+    <text x="434.0" y="265.0" class="lbl">in the eval suite</text>
+    <rect x="670.7" y="156.0" width="246.7" height="120.0" rx="14" fill="#ffffff" fill-opacity="0.035" stroke="#ffffff" stroke-opacity="0.08"/>
+    <rect x="692.7" y="174.0" width="28" height="3" rx="1.5" fill="#34d399"/>
+    <text x="692.7" y="222.0" class="num" fill="#34d399">24</text>
+    <text x="692.7" y="246.0" class="lbl">typed agent tools, plus</text>
+    <text x="692.7" y="265.0" class="lbl">tools customers define</text>
+    <rect x="929.3" y="156.0" width="246.7" height="120.0" rx="14" fill="#ffffff" fill-opacity="0.035" stroke="#ffffff" stroke-opacity="0.08"/>
+    <rect x="951.3" y="174.0" width="28" height="3" rx="1.5" fill="#2dd4bf"/>
+    <text x="951.3" y="222.0" class="num" fill="#2dd4bf">51 ms</text>
+    <text x="951.3" y="246.0" class="lbl">retrieval, down from</text>
+    <text x="951.3" y="265.0" class="lbl">208-288 ms</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="17.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+</svg>
