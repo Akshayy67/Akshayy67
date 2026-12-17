@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="t d">
   <title id="t">Akshay Juluri</title>
-  <desc id="d">Voice AI engineer. Phone agents in Telugu, Hindi and English.</desc>
+  <desc id="d">Voice AI engineer. Phone agents in Telugu, Hindi, Tamil, Kannada and English.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1020"/>
@@ -33,12 +33,16 @@
     <text x="66" y="192" class="line">I build phone agents that answer, book and follow up: from the carrier to the evals.</text>
 
     <g transform="translate(66 218)">
-      <rect width="86" height="30" rx="15" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/>
+      <rect x="0" width="86" height="30" rx="15" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/>
       <text x="43" y="20" text-anchor="middle" class="lang">తెలుగు</text>
       <rect x="96" width="78" height="30" rx="15" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/>
       <text x="135" y="20" text-anchor="middle" class="lang">हिन्दी</text>
-      <rect x="184" width="84" height="30" rx="15" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/>
-      <text x="226" y="20" text-anchor="middle" class="lang">English</text>
+      <rect x="184" width="78" height="30" rx="15" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/>
+      <text x="223" y="20" text-anchor="middle" class="lang">தமிழ்</text>
+      <rect x="272" width="80" height="30" rx="15" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/>
+      <text x="312" y="20" text-anchor="middle" class="lang">ಕನ್ನಡ</text>
+      <rect x="362" width="84" height="30" rx="15" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/>
+      <text x="404" y="20" text-anchor="middle" class="lang">English</text>
     </g>
 
     <!-- a voice, talking -->
