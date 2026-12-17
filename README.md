@@ -35,7 +35,7 @@ Hindi, Tamil, Kannada and English.
 ```mermaid
 flowchart LR
     C(["📞 Caller"]) --> P["Phone carrier<br/>Plivo · Twilio"] --> S["Speech to text<br/>VAD · barge-in"] --> L["LLM + tools<br/>Claude · Gemini"] --> V["Text to speech<br/>Telugu · Hindi · Tamil<br/>Kannada · English"]
-    L <--> T[("Bookings · CRM<br/>knowledge base")]
+    T[("Bookings · CRM<br/>knowledge base")] <--> L
 ```
 
 - **Agent runtime:** 24 typed tools plus tools customers define over HTTP, with LLM failover
@@ -95,9 +95,9 @@ testing.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,fastapi,postgres,redis,aws,docker,githubactions,ts,nodejs,react,nextjs,flutter,kotlin,java&perline=14&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,fastapi,postgres,redis,aws,docker,githubactions,ts,nodejs,react,nextjs,flutter,kotlin,java&perline=14&theme=light" />
-    <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,redis,aws,docker,githubactions,ts,nodejs,react,nextjs,flutter,kotlin,java&perline=14&theme=light" alt="Python, FastAPI, PostgreSQL, Redis, AWS, Docker, GitHub Actions, TypeScript, Node.js, React, Next.js, Flutter, Kotlin, Java" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cfastapi%2Cpostgres%2Credis%2Caws%2Cdocker%2Cgithubactions%2Cts%2Cnodejs%2Creact%2Cnextjs%2Cflutter%2Ckotlin%2Cjava&perline=14&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cfastapi%2Cpostgres%2Credis%2Caws%2Cdocker%2Cgithubactions%2Cts%2Cnodejs%2Creact%2Cnextjs%2Cflutter%2Ckotlin%2Cjava&perline=14&theme=light" />
+    <img src="https://skillicons.dev/icons?i=python%2Cfastapi%2Cpostgres%2Credis%2Caws%2Cdocker%2Cgithubactions%2Cts%2Cnodejs%2Creact%2Cnextjs%2Cflutter%2Ckotlin%2Cjava&perline=14&theme=light" alt="Python, FastAPI, PostgreSQL, Redis, AWS, Docker, GitHub Actions, TypeScript, Node.js, React, Next.js, Flutter, Kotlin, Java" />
   </picture>
 </p>
 
